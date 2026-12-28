@@ -4,7 +4,7 @@ type ModelProvider = 'openai' | 'anthropic' | 'google';
 
 const DEFAULT_MODELS: Record<ModelProvider, string> = {
   openai: 'gpt-4o',
-  anthropic: 'claude-sonnet-4-5-20250929',
+  anthropic: 'claude-sonnet-4-6',
   google: 'gemini-2.5-flash',
 };
 

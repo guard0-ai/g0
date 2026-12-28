@@ -72,7 +72,7 @@ Test an LLM API directly:
 
 ```bash
 g0 test --provider openai --model gpt-4o
-g0 test --provider anthropic --model claude-sonnet-4-5-20250929
+g0 test --provider anthropic --model claude-sonnet-4-6
 g0 test --provider google --model gemini-2.5-flash
 ```
 
