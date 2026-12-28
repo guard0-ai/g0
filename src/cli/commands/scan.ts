@@ -34,7 +34,7 @@ export const scanCommand = new Command('scan')
   .option('--frameworks <ids>', 'Only check specific frameworks (comma-separated)')
   .option('--min-confidence <level>', 'Minimum confidence to report (high|medium|low)')
   .option('--ai', 'Enable AI-powered analysis (requires ANTHROPIC_API_KEY, OPENAI_API_KEY, or GOOGLE_API_KEY)')
-  .option('--model <model>', 'AI model to use (e.g., claude-sonnet-4-5-20250929, gpt-5-mini, gemini-2.5-flash)')
+  .option('--model <model>', 'AI model to use (e.g., claude-sonnet-4-6, gpt-5-mini, gemini-2.5-flash)')
   // v2: --report and --upload are Guard0 Platform features. Kept as hidden
   // flags so passing them still scans normally and surfaces a CTA.
   .addOption(new Option('--report <std>', 'Generate a compliance report (Guard0 Platform)').hideHelp())

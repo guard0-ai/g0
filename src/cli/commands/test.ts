@@ -40,7 +40,7 @@ export const testCommand = new Command('test')
   // Adaptive red teaming is a Guard0 Platform feature. Kept as a hidden flag
   // so passing it still runs a normal test plus a CTA, not an option error.
   .addOption(new Option('--adaptive', 'Enable adaptive red teaming (Guard0 Platform)').hideHelp())
-  .option('--red-team-model <spec>', 'Model for red team attacks (e.g. anthropic/claude-sonnet-4-5-20250929, ollama/mistral, huggingface/org/model)')
+  .option('--red-team-model <spec>', 'Model for red team attacks (e.g. anthropic/claude-sonnet-4-6, ollama/mistral, huggingface/org/model)')
   .option('--fetch-datasets', 'Pre-download HuggingFace datasets (advbench, jailbreakbench, wildjailbreak, anthropic)')
   .option('--a2a <endpoint>', 'A2A (Agent-to-Agent) endpoint to test')
   .option('--concurrency <n>', 'Number of concurrent payload executions (default: 5)')

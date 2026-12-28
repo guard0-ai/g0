@@ -9,7 +9,7 @@ export interface AIProviderOptions {
 }
 
 const DEFAULT_MODELS: Record<string, string> = {
-  anthropic: 'claude-sonnet-4-5-20250929',
+  anthropic: 'claude-sonnet-4-6',
   openai: 'gpt-5-mini',
   google: 'gemini-2.5-flash',
 };
